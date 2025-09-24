@@ -1,0 +1,628 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "nama": "Makanan"
+    },
+    {
+      "id": "2",
+      "nama": "Minuman"
+    },
+    {
+      "id": "3",
+      "nama": "Cemilan"
+    }
+  ],
+  "product": [
+    {
+      "id": "1",
+      "kode": "K-01",
+      "nama": "Sate Ayam",
+      "harga": 16000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/makanan/sate-ayam.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "2",
+      "kode": "K-02",
+      "nama": "Nasi Goreng",
+      "harga": 14000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/makanan/nasi-goreng.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "3",
+      "kode": "K-03",
+      "nama": "Nasi Rames",
+      "harga": 12000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/makanan/nasi-rames.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "4",
+      "kode": "K-04",
+      "nama": "Lontong Kari",
+      "harga": 18000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/makanan/lontong-kari.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "5",
+      "kode": "K-05",
+      "nama": "Mie Goreng",
+      "harga": 13000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/makanan/mie-goreng.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "6",
+      "kode": "K-06",
+      "nama": "Bakso",
+      "harga": 10000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/makanan/bakso.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "7",
+      "kode": "K-07",
+      "nama": "Mie Ayam Bakso",
+      "harga": 14000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/makanan/mie-ayam-bakso.jpg",
+      "category": {
+        "id": 1,
+        "nama": "Makanan"
+      }
+    },
+    {
+      "id": "8",
+      "kode": "K-08",
+      "nama": "Pangsit 6",
+      "harga": 5000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/cemilan/pangsit.jpg",
+      "category": {
+        "id": 3,
+        "nama": "Cemilan"
+      }
+    },
+    {
+      "id": "9",
+      "kode": "K-09",
+      "nama": "Kentang Goreng",
+      "harga": 5000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/cemilan/kentang.jpg",
+      "category": {
+        "id": 3,
+        "nama": "Cemilan"
+      }
+    },
+    {
+      "id": "10",
+      "kode": "K-10",
+      "nama": "Burger",
+      "harga": 15000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/cemilan/burger.jpg",
+      "category": {
+        "id": 3,
+        "nama": "Cemilan"
+      }
+    },
+    {
+      "id": "11",
+      "kode": "K-11",
+      "nama": "Coffe Late",
+      "harga": 15000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/minuman/coffe.jpg",
+      "category": {
+        "id": 2,
+        "nama": "Minuman"
+      }
+    },
+    {
+      "id": "12",
+      "kode": "K-12",
+      "nama": "Es Jeruk",
+      "harga": 7000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/minuman/esjeruk.jpg",
+      "category": {
+        "id": 2,
+        "nama": "Minuman"
+      }
+    },
+    {
+      "id": "13",
+      "kode": "K-13",
+      "nama": "Es Teh",
+      "harga": 5000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/minuman/esteh.jpg",
+      "category": {
+        "id": 2,
+        "nama": "Minuman"
+      }
+    },
+    {
+      "id": "14",
+      "kode": "K-14",
+      "nama": "Teh Hangat",
+      "harga": 3000,
+      "stok": 10,
+      "is_ready": true,
+      "gambar": "/images/minuman/teh.jpg",
+      "category": {
+        "id": 2,
+        "nama": "Minuman"
+      }
+    }
+  ],
+  "keranjang": [],
+  "pesanan": [],
+  "transaksi": [
+    {
+      "id": "6374",
+      "cart": [
+        {
+          "id": "1",
+          "kode": "K-01",
+          "nama": "Sate Ayam",
+          "harga": 16000,
+          "is_ready": true,
+          "gambar": "/images/makanan/sate-ayam.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 10
+        }
+      ],
+      "total": 160000,
+      "tanggal": "2025-09-24T04:50:29.449Z"
+    },
+    {
+      "id": "222f",
+      "cart": [
+        {
+          "id": "3",
+          "kode": "K-03",
+          "nama": "Nasi Rames",
+          "harga": 12000,
+          "is_ready": true,
+          "gambar": "/images/makanan/nasi-rames.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 7
+        }
+      ],
+      "total": 84000,
+      "tanggal": "2025-09-24T04:51:00.757Z"
+    },
+    {
+      "id": "9812",
+      "cart": [
+        {
+          "id": "1",
+          "kode": "K-01",
+          "nama": "Sate Ayam",
+          "harga": 16000,
+          "is_ready": true,
+          "gambar": "/images/makanan/sate-ayam.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 8
+        }
+      ],
+      "total": 128000,
+      "tanggal": "2025-09-24T04:52:34.317Z"
+    },
+    {
+      "id": "1dcd",
+      "cart": [
+        {
+          "id": "3",
+          "kode": "K-03",
+          "nama": "Nasi Rames",
+          "harga": 12000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/nasi-rames.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 2
+        },
+        {
+          "id": "2",
+          "kode": "K-02",
+          "nama": "Nasi Goreng",
+          "harga": 14000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/nasi-goreng.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "1",
+          "kode": "K-01",
+          "nama": "Sate Ayam",
+          "harga": 16000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/sate-ayam.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "4",
+          "kode": "K-04",
+          "nama": "Lontong Kari",
+          "harga": 18000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/lontong-kari.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "6",
+          "kode": "K-06",
+          "nama": "Bakso",
+          "harga": 10000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/bakso.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "9",
+          "kode": "K-09",
+          "nama": "Kentang Goreng",
+          "harga": 5000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/cemilan/kentang.jpg",
+          "category": {
+            "id": 3,
+            "nama": "Cemilan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "8",
+          "kode": "K-08",
+          "nama": "Pangsit 6",
+          "harga": 5000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/cemilan/pangsit.jpg",
+          "category": {
+            "id": 3,
+            "nama": "Cemilan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "7",
+          "kode": "K-07",
+          "nama": "Mie Ayam Bakso",
+          "harga": 14000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/mie-ayam-bakso.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "12",
+          "kode": "K-12",
+          "nama": "Es Jeruk",
+          "harga": 7000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/minuman/esjeruk.jpg",
+          "category": {
+            "id": 2,
+            "nama": "Minuman"
+          },
+          "qty": 1
+        },
+        {
+          "id": "14",
+          "kode": "K-14",
+          "nama": "Teh Hangat",
+          "harga": 3000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/minuman/teh.jpg",
+          "category": {
+            "id": 2,
+            "nama": "Minuman"
+          },
+          "qty": 1
+        },
+        {
+          "id": "13",
+          "kode": "K-13",
+          "nama": "Es Teh",
+          "harga": 5000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/minuman/esteh.jpg",
+          "category": {
+            "id": 2,
+            "nama": "Minuman"
+          },
+          "qty": 1
+        }
+      ],
+      "total": 121000,
+      "tanggal": "2025-09-24T06:59:36.078Z"
+    },
+    {
+      "id": "add0",
+      "cart": [
+        {
+          "id": "3",
+          "kode": "K-03",
+          "nama": "Nasi Rames",
+          "harga": 12000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/nasi-rames.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "2",
+          "kode": "K-02",
+          "nama": "Nasi Goreng",
+          "harga": 14000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/nasi-goreng.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "1",
+          "kode": "K-01",
+          "nama": "Sate Ayam",
+          "harga": 16000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/sate-ayam.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        }
+      ],
+      "total": 42000,
+      "tanggal": "2025-09-24T07:06:31.430Z"
+    },
+    {
+      "id": "29ca",
+      "cart": [
+        {
+          "id": "1",
+          "kode": "K-01",
+          "nama": "Sate Ayam",
+          "harga": 16000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/sate-ayam.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        }
+      ],
+      "total": 16000,
+      "tanggal": "2025-09-24T07:11:11.342Z"
+    },
+    {
+      "id": "071b",
+      "cart": [
+        {
+          "id": "6",
+          "kode": "K-06",
+          "nama": "Bakso",
+          "harga": 10000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/bakso.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "7",
+          "kode": "K-07",
+          "nama": "Mie Ayam Bakso",
+          "harga": 14000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/makanan/mie-ayam-bakso.jpg",
+          "category": {
+            "id": 1,
+            "nama": "Makanan"
+          },
+          "qty": 2
+        },
+        {
+          "id": "9",
+          "kode": "K-09",
+          "nama": "Kentang Goreng",
+          "harga": 5000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/cemilan/kentang.jpg",
+          "category": {
+            "id": 3,
+            "nama": "Cemilan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "12",
+          "kode": "K-12",
+          "nama": "Es Jeruk",
+          "harga": 7000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/minuman/esjeruk.jpg",
+          "category": {
+            "id": 2,
+            "nama": "Minuman"
+          },
+          "qty": 1
+        },
+        {
+          "id": "11",
+          "kode": "K-11",
+          "nama": "Coffe Late",
+          "harga": 15000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/minuman/coffe.jpg",
+          "category": {
+            "id": 2,
+            "nama": "Minuman"
+          },
+          "qty": 1
+        },
+        {
+          "id": "10",
+          "kode": "K-10",
+          "nama": "Burger",
+          "harga": 15000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/cemilan/burger.jpg",
+          "category": {
+            "id": 3,
+            "nama": "Cemilan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "8",
+          "kode": "K-08",
+          "nama": "Pangsit 6",
+          "harga": 5000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/cemilan/pangsit.jpg",
+          "category": {
+            "id": 3,
+            "nama": "Cemilan"
+          },
+          "qty": 1
+        },
+        {
+          "id": "14",
+          "kode": "K-14",
+          "nama": "Teh Hangat",
+          "harga": 3000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/minuman/teh.jpg",
+          "category": {
+            "id": 2,
+            "nama": "Minuman"
+          },
+          "qty": 1
+        },
+        {
+          "id": "13",
+          "kode": "K-13",
+          "nama": "Es Teh",
+          "harga": 5000,
+          "stok": 10,
+          "is_ready": true,
+          "gambar": "/images/minuman/esteh.jpg",
+          "category": {
+            "id": 2,
+            "nama": "Minuman"
+          },
+          "qty": 1
+        }
+      ],
+      "total": 93000,
+      "tanggal": "2025-09-24T07:11:47.746Z"
+    }
+  ]
+}
